@@ -1,0 +1,15 @@
+{
+  "name": "versalo-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Versalo landing page (static)",
+  "scripts": {
+    "build:css": "sass src/scss/main.scss assets/css/main.css --style=compressed --no-source-map",
+    "build:js": "cp src/js/script.js assets/js/script.js",
+    "build": "npm run build:css && npm run build:js",
+    "watch": "sass --watch src/scss/main.scss assets/css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}

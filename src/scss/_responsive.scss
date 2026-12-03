@@ -1,0 +1,82 @@
+// _responsive.scss
+
+@media(max-width: 991.98px) {
+    /*main-benefits*/
+    .main-benefits {
+        &-list {
+            &-col {
+                width: 100%;
+                margin-bottom: 20px;
+                &:last-child {
+                    margin-bottom: 0;
+                }
+            }
+        }
+    }
+    /*main-benefits*/
+}
+
+@media(max-width: 767.98px) {
+    h1, .h1 {
+        font-size: 38px;
+    }
+    h2, .h2 {
+        font-size: 28px;
+    }
+
+    /*main-first*/
+    .main-first {
+        padding: 56px 0 60px;
+        &-txt {
+            font-size: 17px;
+            line-height: 27px;
+        }
+    }
+    /*main-first*/
+
+    /*main-benefits*/
+    .main-benefits {
+        padding: 56px 0;
+        &-ttl {
+            margin-bottom: 28px;
+        }
+        &-list-bl {
+            padding: 22px;
+        }
+    }
+    /*main-benefits*/
+
+    /*main-pricing*/
+    .main-pricing {
+        padding: 56px 0;
+        &-ttl {
+            margin-bottom: 28px;
+        }
+        &-card {
+            padding: 28px 22px;
+        }
+    }
+    /*main-pricing*/
+
+    /*main-signup*/
+    .main-signup {
+        padding: 56px 0 64px;
+    }
+    /*main-signup*/
+}
+
+@media(max-width: 576.98px) {
+    h1, .h1 {
+        font-size: 34px;
+    }
+    /*main-first*/
+    .main-first {
+        &-btns {
+            flex-direction: column;
+        }
+        &-btn {
+            width: 100%;
+        }
+    }
+    /*main-first*/
+}

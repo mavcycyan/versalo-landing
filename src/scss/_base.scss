@@ -1,0 +1,201 @@
+// _base.scss
+
+$color_white: #ffffff;
+$color_black: #000000;
+$color_dark: #1f1147;
+$color_text: #3b3556;
+$color_accent: #5b3df5;
+$color_accent_dark: #4428d6;
+$color_light: #f5f3ff;
+$color_border: #ddd8f3;
+$color_error: #c4122f;
+$color_success: #0b7a4b;
+
+$font_primary: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+
+*, *:before, *:after {
+    box-sizing: border-box;
+}
+
+html, body, h1, h2, h3, p, ul, li, form {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html,
+body {
+    min-height: 100%;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: $font_primary, sans-serif;
+    line-height: 26px;
+    color: $color_text;
+}
+
+body {
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: $color_white;
+}
+
+main {
+    flex-grow: 1;
+    position: relative;
+}
+
+.container {
+    width: 100%;
+    max-width: 1230px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a, button, input {
+    transition: 0.3s;
+}
+
+a {
+    color: $color_accent;
+    text-decoration: none;
+}
+
+img, svg {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+ul {
+    list-style: none;
+}
+
+section {
+    position: relative;
+}
+
+:focus-visible {
+    outline: 3px solid $color_accent;
+    outline-offset: 2px;
+}
+
+/*btns*/
+.btn {
+    display: inline-block;
+    border: 0;
+    border-radius: 10px;
+    padding: 14px 26px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    color: $color_white;
+    background: $color_accent;
+    cursor: pointer;
+    text-align: center;
+    &:hover {
+        background: $color_accent_dark;
+        color: $color_white;
+    }
+    &-sm {
+        padding: 9px 16px;
+        font-size: 14px;
+    }
+}
+/*btns*/
+
+/*headers*/
+h1, .h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    font-weight: 800;
+    color: $color_dark;
+    letter-spacing: -0.02em;
+}
+
+h2, .h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: $color_dark;
+}
+
+h3, .h3 {
+    font-size: 20px;
+    line-height: 1.3;
+    font-weight: 700;
+    color: $color_dark;
+}
+/*headers*/
+
+/*content-block*/
+.content-block {
+    p {
+        margin-bottom: 12px;
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+/*content-block*/
+
+.s_anch {
+    height: 1px;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    opacity: 0;
+    top: -20px;
+    left: 0;
+}
+
+/*form*/
+.form {
+    &-col {
+        width: 100%;
+        margin-bottom: 18px;
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+    &-lbl {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+        color: $color_dark;
+    }
+    &-input {
+        input {
+            display: block;
+            width: 100%;
+            border: 1px solid $color_border;
+            border-radius: 10px;
+            padding: 12px 14px;
+            font-family: inherit;
+            font-size: 16px;
+            line-height: 22px;
+            color: $color_dark;
+            background: $color_white;
+            &:focus {
+                border-color: $color_accent;
+            }
+            &.is-invalid {
+                border-color: $color_error;
+            }
+        }
+    }
+    &-error {
+        display: block;
+        min-height: 20px;
+        margin-top: 4px;
+        font-size: 14px;
+        line-height: 20px;
+        color: $color_error;
+    }
+}
+/*form*/
